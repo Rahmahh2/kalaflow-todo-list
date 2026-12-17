@@ -1,0 +1,6 @@
+{
+  "name": "KalaFlow",
+  "description": "KalaFlow — Aplikasi produktivitas personal modern untuk penjadwalan tugas berwaktu, notifikasi tepat waktu, pelacak kebiasaan, mode fokus ambient, dan analitik mingguan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
